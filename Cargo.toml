@@ -1,0 +1,12 @@
+[package]
+name = "primitives"
+version = "0.1.0"
+edition = "2024"
+
+
+[dependencies]
+loom = { version = "0.7.3", optional = true }
+
+[features]
+default = []
+loom = ["dep:loom"]
