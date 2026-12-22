@@ -356,7 +356,7 @@ mod fixed_window_tests {
 
         let result = Inner::new(clock, rate, valid_interval);
 
-        assert!(matches!(result, Ok(_)))
+        assert!(result.is_ok())
     }
 
     #[test]
