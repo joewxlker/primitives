@@ -8,7 +8,7 @@ Add primitives to your Cargo.toml:
 
 ```toml
 [dependencies]
-primitives = { git = "<git-url>" }
+primitives = { git = "https://github.com/joewxlker/primitives.git" }
 ```
 
 Import in your project:
